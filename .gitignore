@@ -1,0 +1,54 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+node_modules/
+
+# Secrets / runtime artifacts
+*.session
+*.session-journal
+*.session-wal
+*.session-shm
+.env
+.env.*
+!.env.example
+
+# Captured traffic (never commit)
+*.har
+*.har.gz
+*.pcap
+*.pcapng
+*.mitm
+keys.log
+/flows*
+
+# Local-only debugging tools (kept on disk, never committed)
+/tools/capture/
+
+# Local notes and design docs (never published)
+/notes/
+
+# Local scratch
+/tmp/
+scratch/
+
+# Built docs
+/site/
+
+# Local Baileys tracing fixtures
+/scripts/fixtures/tmp_*.mjs
